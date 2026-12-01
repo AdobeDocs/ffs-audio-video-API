@@ -2714,6 +2714,26 @@
                             "type": "boolean",
                             "default": false,
                             "description": "When set to true, applies letterboxing (for vertical output formats) or pillarboxing (for horizontal output formats) instead of cropping to preserve the full source frame."
+                          },
+                          "letterboxBackground": {
+                            "type": "string",
+                            "default": "blur",
+                            "pattern": "^(blur|black|#[0-9A-Fa-f]{6})$",
+                            "description": "Background used for letterboxed or pillarboxed areas: `blur` (default), `black`, or a hex color such as `#1A2B3C`. Requires `applyLetterboxing` to be `true`."
+                          },
+                          "gridLayouts": {
+                            "type": "array",
+                            "description": "Grid layouts the output may use to stack multiple people. Use `[{\"layout\": \"auto\"}]` to allow every supported layout, or `[{\"layout\": \"none\"}]` or `[]` to allow none. `auto` and `none` cannot be combined with other entries. If a shot calls for a layout that isn't allowed, an allowed layout with fewer cells (showing the most prominent people) or a single crop is used instead. When grid layouts are enabled (any layout other than `none`, or an empty list), `analysis.sceneEditDetection` can't be `true`, `analysis.focalPoints` must be empty, and `output.format.sidecar`, if set, must be `otio`.",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "layout": {
+                                  "type": "string",
+                                  "enum": ["auto", "none", "top_bottom", "grid_2x2", "top_1_bottom_2", "top_2_bottom_1"]
+                                }
+                              },
+                              "required": ["layout"]
+                            }
                           }
                         },
                         "description": "Layout configuration for the output."
@@ -3267,6 +3287,19 @@
                                       "url"
                                     ],
                                     "description": "Details of the output destination, including a pre-signed URL."
+                                  },
+                                  "gridLayoutsUsed": {
+                                    "type": "array",
+                                    "description": "Grid layouts used in this rendition. Absent when grid layouts were not requested; empty when none were used.",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "layout": {
+                                          "type": "string",
+                                          "enum": ["top_bottom", "grid_2x2", "top_1_bottom_2", "top_2_bottom_1"]
+                                        }
+                                      }
+                                    }
                                   }
                                 },
                                 "required": [
@@ -3357,6 +3390,19 @@
                                       "url"
                                     ],
                                     "description": "Details of the output destination, including a pre-signed URL."
+                                  },
+                                  "gridLayoutsUsed": {
+                                    "type": "array",
+                                    "description": "Grid layouts used in this rendition. Absent when grid layouts were not requested; empty when none were used.",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "layout": {
+                                          "type": "string",
+                                          "enum": ["top_bottom", "grid_2x2", "top_1_bottom_2", "top_2_bottom_1"]
+                                        }
+                                      }
+                                    }
                                   }
                                 },
                                 "required": [
