@@ -41,9 +41,9 @@ The required parameters are:
 
 <InlineAlert variant="warning" slots="heading, text" />
 
-Tokens for TLS need additional scopes
+Tokens for TLS and active speaker detection in Reframe need additional scopes
 
-Translate and Lip Sync (TLS) tokens can be generated but MAY NOT BE VALID without two cards included on your developer console project. To authenticate the TLS API, add another API from the Firefly services family to your project on the Adobe developer console.
+Translate and Lip Sync (TLS) tokens, and Reframe tokens used with `activeSpeakerDetection`, can be generated but MAY NOT BE VALID without two cards included on your developer console project. To authenticate these APIs, add another API from the Firefly services family to your project on the Adobe developer console.
 
 Automate your token generation by calling the IMS endpoint above using standard OAuth2 libraries. Using industry-standard libraries is the quickest and most secure way of integrating with OAuth.
 
