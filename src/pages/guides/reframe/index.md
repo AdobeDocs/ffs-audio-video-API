@@ -199,6 +199,8 @@ When `removeLetterboxing` is set to `true`, the Reframe API detects and removes 
 
 When `applyLetterboxing` is set to `true`, the output may contain letterboxing for vertical formats and pillarboxing for horizontal aspect ratios.
 
+* **Apple ProRes** is supported as a video codec, in addition to H.264 and HEVC. When the source video is ProRes, the output is also encoded as ProRes and preserves the source profile (Apple ProRes 422 Proxy, 422 LT, 422, 422 HQ, 4444, or 4444 XQ), including alpha for 4444 profiles. ProRes input and output use the `.mov` container.
+
 `video.removeLetterboxing` and `output.layout.applyLetterboxing` cannot both be `true` in the same request.
 
 * With v2, choose the **background** of letterboxed or pillarboxed areas with `letterboxBackground`: `blur` (default), `black`, or a hex color such as `#1A2B3C`. It requires `applyLetterboxing` to be `true`.

@@ -6495,7 +6495,7 @@
               "mov",
               "source"
             ],
-            "description": "Media format for the output video. If only the OTIO file is needed, set this as `none`."
+            "description": "Media format for the output video. If only the OTIO file is needed, set this as `none`. Supported video codecs are H.264, HEVC, and Apple ProRes. For ProRes sources, the output is ProRes (matching the source profile) in a `.mov` container."
           },
           "sidecar": {
             "type": "string",
