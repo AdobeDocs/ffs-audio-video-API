@@ -201,6 +201,32 @@ When `applyLetterboxing` is set to `true`, the output may contain letterboxing f
 
 `video.removeLetterboxing` and `output.layout.applyLetterboxing` cannot both be `true` in the same request.
 
+* With v2, choose the **background** of letterboxed or pillarboxed areas with `letterboxBackground`: `blur` (default), `black`, or a hex color such as `#1A2B3C`. It requires `applyLetterboxing` to be `true`.
+
+```json
+"output": {
+    "layout": {
+        "applyLetterboxing": true,
+        "letterboxBackground": "black"
+    }
+}
+```
+
+* With v2, allow **grid layouts** that stack multiple people in one frame by listing them in `gridLayouts`:
+
+```json
+"output": {
+    "layout": {
+        "gridLayouts": [
+            { "layout": "top_bottom" },
+            { "layout": "grid_2x2" }
+        ]
+    }
+}
+```
+
+Supported layouts are `top_bottom`, `grid_2x2`, `top_1_bottom_2`, and `top_2_bottom_1`. Use `auto` to allow all of them, or `none` (or an empty list) to allow none. `auto` and `none` can't be combined with other entries. The list is an allow-list: if a shot calls for a layout that isn't allowed, the service uses an allowed layout with fewer cells (showing the most prominent people), or a single crop. When grid layouts are enabled (any layout other than `none`, or an empty list), `sceneEditDetection` can't be `true`, `focalPoints` must be empty, and `format.sidecar`, if set, must be `otio`. The layouts used for each rendition are returned in `gridLayoutsUsed` in the job status response.
+
 * By default, when requesting an `otio` sidecar (`output.format.sidecar: "otio"`) with multiple renditions, each rendition receives its own sidecar file. To instead receive **one combined sidecar bundle** for all renditions, set `output.sidecarOptions`:
 
 ```json
