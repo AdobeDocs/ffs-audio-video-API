@@ -68,7 +68,7 @@ You may encounter a `HTTP 429 "Too Many Requests"` error if usage exceeds either
 | Upload/Download type | Pre-signed URLs to individual videos, overlays | Pre-signed URLs to individual videos |
 | Video Duration (Max) | 30 minutes | Same as source |
 | Video Size (Max) | 10 GB | Same as source |
-| Video Codecs | H.265/HEVC (only 4:2:0), H.264/AVC | Same as source |
+| Video Codecs | H.265/HEVC (only 4:2:0), H.264/AVC, Apple ProRes | Same as source |
 | Color Properties | BT 601, BT 709, BT 2020, BT 2020 HLG, BT 2020 PQ | Same as source |
 | Frame Rate | 24, 25, 29.97, 30, 50, 59.94, 60 | Same as source |
 | 4K Support | Yes | Yes |
@@ -165,7 +165,7 @@ Technical details for videos used as input:
 - **Max Size:** 2GiB
 - **FPS:** 24 fps, 25 fps, 29.97, 30, 50, 59.94, 60
 - **Resolution (max):** Full HD `1920*1080px` or `1080*1920px`
-- **CODEC**: `H.264, HEVC`
+- **CODEC**: `H.264, HEVC, Apple ProRes`
 - **Formats/container:** .mp4, .mov
 - **Input medium:** Pre-signed URL
 - **Render time:** 3x the video length, 10x the video length (for 30 fps and 1080 resolution) if `lipSync` is enabled
