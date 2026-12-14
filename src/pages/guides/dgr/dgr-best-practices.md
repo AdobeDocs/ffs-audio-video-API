@@ -375,7 +375,7 @@ Any comments or groups in the Essential Graphics panel are currently not readabl
 - `.zip` file containing:
   - `.aep` file (Adobe After Effects Project)
   - Project footage (assets) folder
-- Font files
+  - `Fonts` folder with font files (see [Bundled fonts](dgr-render.md#bundled-fonts-aep))
 - Accompanying guide
 - Sample media files for testing (if testing is required)
 
