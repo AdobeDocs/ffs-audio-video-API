@@ -62,14 +62,14 @@
     {
       "page": "/getting-started/usage/",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/311388425?v=4",
         "https://avatars.githubusercontent.com/u/4747009?v=4",
         "https://avatars.githubusercontent.com/u/361448344?v=4",
         "https://avatars.githubusercontent.com/u/135358645?v=4",
-        "https://avatars.githubusercontent.com/u/311388425?v=4",
         "https://avatars.githubusercontent.com/u/144417046?v=4",
         "https://avatars.githubusercontent.com/u/195011431?v=4"
       ],
-      "lastUpdated": "12/1/2026"
+      "lastUpdated": "12/15/2026"
     },
     {
       "page": "/guides/",
@@ -107,7 +107,7 @@
         "https://avatars.githubusercontent.com/u/120120546?v=4",
         "https://avatars.githubusercontent.com/u/195011431?v=4"
       ],
-      "lastUpdated": "11/19/2026"
+      "lastUpdated": "12/15/2026"
     },
     {
       "page": "/guides/dgr/dgr-describe",
@@ -130,6 +130,7 @@
     {
       "page": "/guides/dgr/dgr-render",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/311388425?v=4",
         "https://avatars.githubusercontent.com/u/135358645?v=4",
         "https://avatars.githubusercontent.com/u/120120546?v=4",
         "https://avatars.githubusercontent.com/u/4747009?v=4",
@@ -138,7 +139,7 @@
         "https://avatars.githubusercontent.com/u/278599571?v=4",
         "https://avatars.githubusercontent.com/u/8681544?v=4"
       ],
-      "lastUpdated": "11/23/2026"
+      "lastUpdated": "12/15/2026"
     },
     {
       "page": "/guides/dgr/dgr-sample-mogrt-wknd",
