@@ -340,7 +340,7 @@ When preparing *.mogrt* files for API automation, consider these guidelines:
     - Avoid all third party plugins.
 2. Fonts
     - Use fonts that can be legally distributed and uploaded.
-    - If a font is required, ensure that it's listed in the Describe response and provided in the Render request.
+    - If a font is required, ensure that it's listed in the Describe response and provided in the Render request. For AEP, fonts can instead be bundled in the source `.zip` (see [Bundled fonts](../../guides/dgr/dgr-render.md#bundled-fonts-aep)).
 3. Audio handling
     - The Render API supports **global audio replacement** when the template exposes an audio control: set `audioPreference` to `"replace"` or `"mix"` in the request. See [Audio control](../../guides/dgr/dgr-render.md#audio-control) in [Using the Render API](../../guides/dgr/dgr-render.md).
     - The Essential Graphics panel in After Effects does not configure audio replacement; use the Describe API to discover controls and supply assets in the Render request.

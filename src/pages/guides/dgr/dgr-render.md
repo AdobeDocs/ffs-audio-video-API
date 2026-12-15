@@ -832,7 +832,7 @@ Paginate by following `paging.nextUrl` until it is absent (last page).
 
 ### Presets
 
-You can use the `presetId` from the list of export presets returned by the [Get Presets API](index.md), or use custom encoder presets via a pre-signed URL. For details on preparing custom presets, see [Custom encoding presets](https://helpx.adobe.com/in/media-encoder/using/custom-encoding-presets.html) in Adobe Help.
+You can use the `presetId` from the list of export presets returned by the [Get Presets API](index.md), or use custom encoder presets via a pre-signed URL. For details on preparing custom presets, see [Custom encoding presets](https://helpx.adobe.com/in/media-encoder/using/custom-encoding-presets.html) in Adobe Help. Custom `.epr` presets are supported for both `mogrt` and `aep` renders.
 
 ### Assets
 
@@ -856,6 +856,18 @@ The `config.handleMissingFonts` parameter controls behavior when a required font
 - `use_default` – Use Premiere Pro fallback behavior.
 
 If `handleMissingFonts` is not provided, the default is `use_default`.
+
+### Bundled fonts (AEP)
+
+For AEP renders, you can bundle fonts inside the source `.zip` instead of listing them in `fonts[]`. Place `.otf`, `.ttf`, `.ttc`, or `.otc` files in a `Fonts/` folder next to the `.aep` file, or in `Footage/Fonts/` (or `(Footage)/Fonts/`); subfolders are allowed. Bundled fonts are installed automatically, so no font details are needed in the request body. You are responsible for holding valid licenses for any fonts you bundle.
+
+```text
+project.zip
+├── project.aep
+├── Fonts/
+│   └── Roboto-Bold.otf
+└── Footage/
+```
 
 ### Sidecar
 
