@@ -37,10 +37,11 @@
     {
       "page": "/getting-started/",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/4747009?v=4",
         "https://avatars.githubusercontent.com/u/195011431?v=4",
         "https://avatars.githubusercontent.com/u/41382203?v=4"
       ],
-      "lastUpdated": "2/18/2026"
+      "lastUpdated": "12/17/2026"
     },
     {
       "page": "/getting-started/avatar-catalog/",
@@ -165,7 +166,7 @@
         "https://avatars.githubusercontent.com/u/41382203?v=4",
         "https://avatars.githubusercontent.com/u/195011431?v=4"
       ],
-      "lastUpdated": "12/1/2026"
+      "lastUpdated": "12/17/2026"
     },
     {
       "page": "/guides/TLS/",
