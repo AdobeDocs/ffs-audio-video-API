@@ -6372,6 +6372,11 @@
               "description": "See documentation for Semantic Subject Lock.",
               "url": "https://developer.adobe.com/audio-video-firefly-services/getting-started/semantic-search/"
             }
+          },
+          "activeSpeakerDetection": {
+            "type": "boolean",
+            "default": false,
+            "description": "When `true`, uses the video's audio and the visible faces to keep the active speaker in frame, together with any allowed `output.layout.gridLayouts`. Cannot be combined with `sceneEditDetection: true` or `focalPoints`, and `output.format.sidecar`, if set, must be `otio`."
           }
         },
         "description": "Analysis configuration for the video processing."
