@@ -877,7 +877,7 @@ For AEP renders, set `config.sidecar` to `"aep"` to also produce the collected A
 
 ### App version
 
-Set `config.appVersion` (optional) to an Adobe major version string (for example, `"26"`) to pin the render to that version. Omit it to use the service default. Invalid or unsupported values fail fast with HTTP `422` (`app_version_invalid` or `app_version_unsupported`).
+Set `config.appVersion` (optional) to a supported Adobe major version (`"26"` or `"27"`) to pin the render to that version. Omit it to use the service default. Invalid or unsupported values fail fast with HTTP `422` (`app_version_invalid` or `app_version_unsupported`).
 
 Completed render jobs (`succeeded` or `partially_succeeded`) report the version used in the top-level `appVersion` field of the [Get Status response](#get-status-success-response-200).
 
