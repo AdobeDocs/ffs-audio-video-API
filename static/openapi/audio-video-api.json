@@ -5073,6 +5073,10 @@
                   "aep"
                 ],
                 "description": "Optional. Applicable only when `type` is `aep`. Set to `aep` to also produce the collected After Effects project (a self-contained archive of the `.aep` file and its footage), returned as `sidecarDestination` on each output. Not supported for `mogrt` renders."
+              },
+              "appVersion": {
+                "type": "string",
+                "description": "Optional Adobe major version (for example, `\"26\"`) to run the render on. Omit to use the service default. Invalid or unsupported values return HTTP `422` (`app_version_invalid` or `app_version_unsupported`)."
               }
             }
           },
@@ -5533,6 +5537,10 @@
             "type": "string",
             "format": "uri",
             "description": "Pre-built retry payload URL containing only the failed items. Present only when `status` is `partially_succeeded`. Applies only to render jobs (`POST /v1/templates/render`)."
+          },
+          "appVersion": {
+            "type": "string",
+            "description": "Adobe major version (for example, `\"26\"`) used to render the job. Present only on `succeeded` and `partially_succeeded` render jobs (`POST /v1/templates/render`)."
           },
           "output": {
             "type": "object",
