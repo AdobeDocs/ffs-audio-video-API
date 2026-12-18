@@ -5076,7 +5076,11 @@
               },
               "appVersion": {
                 "type": "string",
-                "description": "Optional Adobe major version (for example, `\"26\"`) to run the render on. Omit to use the service default. Invalid or unsupported values return HTTP `422` (`app_version_invalid` or `app_version_unsupported`)."
+                "enum": [
+                  "26",
+                  "27"
+                ],
+                "description": "Optional Adobe major version to run the render on. Supported values: `\"26\"`, `\"27\"`. Omit to use the service default. Invalid or unsupported values return HTTP `422` (`app_version_invalid` or `app_version_unsupported`)."
               }
             }
           },
@@ -5540,7 +5544,7 @@
           },
           "appVersion": {
             "type": "string",
-            "description": "Adobe major version (for example, `\"26\"`) used to render the job. Present only on `succeeded` and `partially_succeeded` render jobs (`POST /v1/templates/render`)."
+            "description": "Adobe major version (for example, `\"26\"` or `\"27\"`) used to render the job. Present only on `succeeded` and `partially_succeeded` render jobs (`POST /v1/templates/render`)."
           },
           "output": {
             "type": "object",
